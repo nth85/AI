@@ -1,0 +1,13 @@
+https://devops.vn/posts/kinh-nghiem-thi-claude-certified-architect-ccar-f/?fbclid=IwY2xjawV7IY9leHRuA2FlbQIxMABwZG9mAWJyaWQRMTJWT3ExUWJWY3g2SUZFTnFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf0aB21NG_RIoB-KVoshczf_B9y9T0KxDSUP6SJIyyI4EGX2S0NspbjSlW2zM_aem_APCcIgImCDS9KFCrq0jYqg
+
+CCAO-F giúp xây dựng nền tảng về cách sử dụng Claude
+CCAR-F  Claude Certified Architect – Foundations
+mang đến một góc nhìn chuyên sâu hơn về việc thiết kế, triển khai và vận hành các ứng dụng AI trong môi trường thực tế
+
+Nhóm kiến thức	Nội dung cần nắm
+Agentic Architecture	Agentic Loop, Tool Use, điều phối workflow
+Tool Design & MCP	Thiết kế công cụ, MCP Server, Tool Selection
+Error Handling	Error Classification, Retry, Recovery
+Context Management	Conversation History, State, Context Window
+Claude Code	CLAUDE.md, Rules, Skills, Hooks, Plan Mode
+Reliability & Safety	Human-in-the-loop, Escalation, Guardrails
